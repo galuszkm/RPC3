@@ -20,7 +20,7 @@ import {
 } from 'echarts/components';
 import { LegacyGridContainLabel } from 'echarts/features';
 import { CanvasRenderer } from 'echarts/renderers';
-import ReactECharts from 'echarts-for-react/esm/core';
+import ReactECharts from 'echarts-for-react/lib/core';
 import type { LineSeriesOption } from 'echarts/charts';
 import type {
   AriaComponentOption,
